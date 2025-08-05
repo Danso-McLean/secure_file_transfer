@@ -1,0 +1,8 @@
+ubuntu-s-2vcpu-4gb-lon1-01@188.166.168.133: Permission denied (publickey).
+rsync: connection unexpectedly closed (0 bytes received so far) [sender]
+rsync error: unexplained error (code 255) at io.c(232) [sender=3.2.7]
+Tue Aug  5 12:35:29 PM GMT 2025: Transfer successful.
+ubuntu-s-2vcpu-4gb-lon1-01@188.166.168.133: Permission denied (publickey).
+rsync: connection unexpectedly closed (0 bytes received so far) [sender]
+rsync error: unexplained error (code 255) at io.c(232) [sender=3.2.7]
+Tue Aug  5 12:53:57 PM GMT 2025: Transfer successful.
